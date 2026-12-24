@@ -1,0 +1,7 @@
+sentence-transformers>=3
+openai>=1.66
+numpy
+pandas
+matplotlib
+ipykernel
+python-dotenv
